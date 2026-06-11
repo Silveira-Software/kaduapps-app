@@ -5,7 +5,7 @@ import { createContext, useContext, useEffect, useState, ReactNode } from 'react
 interface Session {
   token: string;
   user: { id: string; email: string; name?: string };
-  workspace: { id: string; name: string; slug: string };
+  workspace: { id: string; name: string; slug: string; plan?: string };
 }
 
 const SessionContext = createContext<{

@@ -1,7 +1,7 @@
 module.exports = {
   apps: [
     {
-      name: 'silveira-dashboard',
+      name: 'kaduapps-app',
       script: 'node_modules/next/dist/bin/next',
       args: 'start -p 3001',
       instances: 2,
@@ -13,8 +13,8 @@ module.exports = {
         NODE_ENV: 'production',
         PORT: 3001,
       },
-      error_file: '/home/silveira-dashboard/logs/dashboard-error.log',
-      out_file: '/home/silveira-dashboard/logs/dashboard-out.log',
+      error_file: '/home/kaduapps-app/logs/error.log',
+      out_file: '/home/kaduapps-app/logs/out.log',
       time: true,
     },
   ],
